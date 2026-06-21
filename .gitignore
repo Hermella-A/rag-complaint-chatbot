@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# Data
+data/raw/*.csv
+data/processed/*.csv
+*.db
+*.parquet
+*.sqlite
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Vector store
+vector_store/
+
+# VS Code
+.vscode/
+
+# Models
+models/
