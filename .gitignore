@@ -15,9 +15,7 @@ data/processed/*.csv
 *.parquet
 *.sqlite
 
-# Jupyter
-.ipynb_checkpoints/
-*.ipynb
+
 
 # Vector store
 vector_store/
